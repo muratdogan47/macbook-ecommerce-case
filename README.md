@@ -8,7 +8,7 @@ This is a prototype of an e-commerce website developed for the case study. It in
 * **Styling:** Tailwind CSS
 * **State Management:** Zustand
 * **Data:** In-memory JSON structure
-* **AI Tools:** Google Gemini (used for development assistance and layout structuring)
+* **AI Tools:** Google Gemini and Claude (used for development assistance and layout structuring)
 
 **Reasoning:** I chose Next.js for its efficient routing and Tailwind CSS for rapid UI development. Zustand was preferred for state management due to its lightweight structure and minimal boilerplate compared to alternatives like Redux. I used an in-memory JSON file to keep the application local and simple, as requested — no database was needed for this scope.
 
